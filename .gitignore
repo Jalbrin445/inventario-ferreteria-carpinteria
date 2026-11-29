@@ -1,24 +1,42 @@
-# Byte-compiled / optimized / DLL files
-__pycache__/
-*.py[cod]
-
-# Virtual environments
+# Entornos virtuales y dependencias
 .venv/
 venv/
 env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
 
-# Distribution / packaging
-build
+# Variables de entorno y credenciales (HVQ Cloud / PostgreSQL)
+.env
+.env.local
+.env.*.local
+*.pem
+*.crt
+*.key
+
+# Empaquetado nativo (PyInstaller / Nuitka)
+build/
 dist/
+*.spec
 *.egg-info/
 
-# Testing & linters
-.pytest_cache/
-.ruff_cache/
-.mypy_cache/
-.coverage
+# IDEs y Editores (VS Code)
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# Environment variables & local files
-.env
-*.log
-*.sqlite3
+# Archivos temporales del sistema operativo (Linux / macOS / Windows)
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Reportes y respaldos locales generados en pruebas
+*.xlsx
+*.pdf
+*.sql.bak
+!docs/**/*.pdf
